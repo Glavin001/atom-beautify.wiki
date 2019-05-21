@@ -1,1 +1,1 @@
-[cridto tab](https://get.cryptobrowser.site/5261431)
+.
